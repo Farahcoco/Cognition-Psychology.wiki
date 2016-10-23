@@ -1,0 +1,34 @@
+- [课程大纲及教学安排](Home)
+- [预习建议](SuggestionCoursePreview)
+- 学习资源
+  - [「认知写作学」参考手册] (https://www.fangcloud.com/share/c665023eea6f213bcc785c3606)
+  - [学习习惯建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionLearningStyle)
+   	 - [最小 XX](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWritingMinimum)
+  - [写作建议](https://github.com/OpenMindClub/Writer003/wiki/SuggestionWriting)
+      - [编制个人写作清单](https://github.com/OpenMindClub/Writer003/wiki/HbWritingStyleChecklist)
+      - [删减元话语](SuggestionWritingMetadiscourse)
+ - [BP制作建议](https://github.com/OpenMindClub/Writer003/wiki/HbBP)
+- 作业点评/答疑汇总
+   - 7w [答疑](https://github.com/OpenMindClub/Writer003/wiki/7wQA)/[点评](https://github.com/OpenMindClub/Writer003/wiki/7wAssignmentReview)
+	- 6w [答疑 ](https://github.com/OpenMindClub/Writer003/wiki/6wQA) /[点评](https://github.com/OpenMindClub/Writer003/wiki/6wAssignmentReview)
+	- 5w [点评](https://github.com/OpenMindClub/Writer003/wiki/5wAssignmentReview)/[答疑 ](https://github.com/OpenMindClub/Writer003/wiki/5wQA)
+	- 4w [点评](https://github.com/OpenMindClub/Writer003/wiki/4wAssignmentReview)/[答疑 ](https://github.com/OpenMindClub/Writer003/wiki/4wQA)
+	- 3w [点评](https://github.com/OpenMindClub/Writer003/wiki/3wArticleReview)/[答疑 ](https://github.com/OpenMindClub/Writer003/wiki/3wQA)
+	- 2w [点评](https://github.com/OpenMindClub/Writer003/wiki/2wArticleReview)/[答疑 ](https://github.com/OpenMindClub/Writer003/wiki/2wQA)
+	- 1w [点评](https://github.com/OpenMindClub/Writer003/wiki/1wArticleReview)/[答疑 ](https://github.com/OpenMindClub/Writer003/wiki/1wQA)
+- 工具使用指南
+	- [开智学堂 APP 使用](https://github.com/OpenMindClub/Writer003/wiki/HbAPP)
+	- [GitHub 消息提醒配置](https://github.com/OpenMindClub/Share/wiki/HbGitHubNotifyStu)
+	- [GitBook 建议配置](https://github.com/OpenMindClub/Share/wiki/HbGitHubNotifyStu)
+	- [作业/笔记提交](https://github.com/OpenMindClub/Share/wiki/HbAssignmentHandup)
+- 线下活动指引
+	- [学员互助活动指南](https://github.com/OpenMindClub/Share/wiki/HbOMeeupOrganizer)
+	- [各地活动空间清单](https://github.com/OpenMindClub/Share/wiki/IdxOfflineSpace)
+- 摘星组小组文档
+	- [Log160710IceBreaking](LogStar160710IceBreaking)
+	- [Log160715ToolUse](LogStar160715ToolUse)
+  - [Log160722JointMeeting](LogFishStar160722JointMeeting)
+- 鲑鱼组小组文档
+    * [Log160715ToolUse](LogFish160715ToolUse)
+    * [Log160722JointMeeting](LogFishStar160722JointMeeting)
+
